@@ -1,0 +1,54 @@
+
+
+pip install pyserial
+pip install pyqt5
+
+pyuic5 -x GUI2.ui -o gui2.py
+pyrcc5 image.qrc -o image.py
+
+pip install pyinstaller
+pyinstaller --onefile --windowed ver4.py
+
+Ver1/ 4/10/2025
+
+Display limit 20 dong
+
+
+
+ver2
+1️⃣ Giới hạn log 20 dòng (không giật, không mất màu)
+✅ 2️⃣ Tối ưu hàm đọc COM (tách xử lý riêng, GUI không lag)
+✅ 3️⃣ Gom màu sắc vào hằng số dễ bảo trì
+✅ 4️⃣ Tự reset màu sensor & xóa log khi mở chương trình
+✅ 6️⃣ Cải thiện UX khi kết nối COM (tự disable/enable combobox)
+
+
+Add: Count/ Load count
+Add: Make QR Code
+Add: csv file
+Format Print QR
+
+
+chưa rst value everyday
+
+Ver3
+
+update rest theo ngay,,,,,,but chua check 
+
+build loi
+
+
+ver4
+
+
+pyinstaller -F -w ver4.py `
+  --add-data "stick.png;." `
+  --add-data "config.csv;." `
+  --hidden-import PyQt5.QtPrintSupport `
+  --hidden-import serial.tools.list_ports `
+  --collect-all PyQt5
+
+
+
+
+
